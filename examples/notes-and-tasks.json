@@ -1,0 +1,41 @@
+{
+  "lists": [
+    { "key": "notes", "name": "Apuntes y Reuniones", "pos": "bottom" },
+    { "key": "docs", "name": "Documentación", "pos": "bottom" },
+    { "key": "actions", "name": "Pendientes", "pos": "bottom" }
+  ],
+  "labels": [
+    { "key": "lb_notes", "name": "Apuntes", "color": "yellow" },
+    { "key": "lb_docs", "name": "Docs", "color": "blue" },
+    { "key": "lb_prio", "name": "Prioridad", "color": "red" }
+  ],
+  "cards": [
+    {
+      "listKey": "notes",
+      "name": "Resumen Sprint 12",
+      "desc": "## Puntos clave\n- Reducir latencia en login\n- Activar refresh tokens",
+      "labelKeys": ["lb_notes"]
+    },
+    {
+      "listKey": "docs",
+      "name": "Endpoints de Autenticación",
+      "desc": "- `POST /auth/login`\n- `POST /auth/refresh`\n- TTL del JWT: 15 min",
+      "labelKeys": ["lb_docs"]
+    },
+    {
+      "listKey": "actions",
+      "name": "Revisar expiración de sesión",
+      "desc": "Validar comportamiento cuando el refresh token vence.",
+      "labelKeys": ["lb_prio"],
+      "checklists": [
+        {
+          "name": "Tareas",
+          "items": [
+            "Probar expiración en staging",
+            "Actualizar documentación de errores 401"
+          ]
+        }
+      ]
+    }
+  ]
+}

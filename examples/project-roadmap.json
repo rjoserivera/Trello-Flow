@@ -1,0 +1,34 @@
+{
+  "lists": [
+    { "key": "backlog", "name": "Backlog", "pos": "bottom" },
+    { "key": "doing", "name": "In Progress", "pos": "bottom" },
+    { "key": "done", "name": "Done", "pos": "bottom" }
+  ],
+  "labels": [
+    { "key": "backend", "name": "Backend", "color": "green" },
+    { "key": "frontend", "name": "Frontend", "color": "purple" }
+  ],
+  "cards": [
+    {
+      "listKey": "backlog",
+      "name": "API Rate Limiting",
+      "desc": "Add per-user rate limit middleware on public endpoints.",
+      "labelKeys": ["backend"],
+      "checklists": [
+        {
+          "name": "Acceptance Criteria",
+          "items": [
+            "Return HTTP 429 with Retry-After header",
+            "Add integration test"
+          ]
+        }
+      ]
+    },
+    {
+      "listKey": "doing",
+      "name": "Onboarding Modal",
+      "desc": "Guide first-time users through workspace setup.",
+      "labelKeys": ["frontend"]
+    }
+  ]
+}
